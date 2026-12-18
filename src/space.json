@@ -1,0 +1,8 @@
+{
+  "description": "角色房间主页：私人SNS、日记日程体重、家计簿、天气日历、衣柜换装、扭蛋打卡。",
+  "entry": "client/dist/index.html",
+  "name": "全能角色房间",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "character-room-pro"
+}

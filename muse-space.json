@@ -1,0 +1,26 @@
+{
+  "spec": "1",
+  "name": "全能角色房间",
+  "version": "1.0.0",
+  "category": "游戏娱乐",
+  "tags": [
+    "角色房间",
+    "箱庭",
+    "换装",
+    "日记",
+    "家计簿"
+  ],
+  "summary": "陪伴角色房间加生活主页，动态日记家计一处管",
+  "requiredApps": [],
+  "cover": "screenshots/01.png",
+  "author": {
+    "name": "leia05530-cpu",
+    "inviteCode": "",
+    "links": {
+      "bilibili": "",
+      "douyin": "",
+      "xiaohongshu": "",
+      "x": ""
+    }
+  }
+}
